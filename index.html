@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chennai Nightlife</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+     background: url(chennai\ night\ img.jpeg)no-repeat center center;
+      background-size: cover;
+      height: 60vh;
+      color: hsla(150, 9%, 96%, 0.815);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      text-shadow: 2px 2px 4px black;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Chennai Nightlife</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Clubs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero text-center">
+    <h1>Experience the Beat of Chennai</h1>
+  </div>
+
+  <!-- Featured Places -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Top Spots Tonight</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="download.webp" alt="Club">
+          <div class="card-body">
+            <h5 class="card-title">Illusions - The Madras Pub</h5>
+            <p class="card-text">Popular among locals and tourists. Live DJ and cocktails.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+            <img src="bar img.jpeg" alt="bar">
+          <div class="card-body">
+            <h5 class="card-title">Pasha – The Park</h5>
+            <p class="card-text">Luxury lounge with vibrant ambience and music.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+            <img src="cafe img.jpeg" alt="cafe">
+          <div class="card-body">
+            <h5 class="card-title">Midnight Express Cafe</h5>
+            <p class="card-text">Perfect for late-night bites and chai with friends.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Events Carousel -->
+  <div class="container mb-5">
+    <h2 class="text-center mb-4">Upcoming Events</h2>
+    <div id="eventCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="dj party img.jpeg" class="d-block w-100" alt="event 1">
+        </div>
+        <div class="carousel-item">
+        <img src="music img.jpeg" class="d-block w-100" alt="event 2">
+        </div>
+        <div class="carousel-item">
+          <img src="night club.jpeg" class="d-block w-100" alt="Event 3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#eventCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#eventCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-4">
+    <p>© 2025 Chennai Nightlife | Follow us on
+      <a href="#" class="text-white ms-2">Instagram</a> |
+      <a href="#" class="text-white">Facebook</a>
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
